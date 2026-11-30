@@ -3,11 +3,8 @@
 [Verse 1]
 
 Sáng nắng chiều mưa năm qua đã cố gắng nhiều chưa
-
 Thức tối cày trưa không nhàn hạ như lúc mới ngày xưa
-
 Thời gian thoi đưa làm ta quên khuấy bao nhiêu dự định vẫn còn đang trên giấy
-
 Số dư tài khoản thì chẳng tăng thêm mấy
 
 Ở lại bên này hay là sang bên ấy
