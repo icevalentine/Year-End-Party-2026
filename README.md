@@ -4,7 +4,7 @@
 
 Sáng nắng chiều mưa năm qua đã cố gắng nhiều chưa
 
-<span style="color: #1e90ff;">Thức tối cày trưa không nhàn hạ như lúc mới ngày xưa</span>
+Thức tối cày trưa không nhàn hạ như lúc mới ngày xưa
 
 Thời gian thoi đưa làm ta quên khuấy 
 
