@@ -1,19 +1,32 @@
 # Lyrics 
 
 [Verse 1]
+
 Sáng nắng chiều mưa năm qua đã cố gắng nhiều chưa
+
 Thức tối cày trưa không nhàn hạ như lúc mới ngày xưa
+
 Thời gian thoi đưa làm ta quên khuấy bao nhiêu dự định vẫn còn đang trên giấy
+
 Số dư tài khoản thì chẳng tăng thêm mấy
+
 Ở lại bên này hay là sang bên ấy
+
 Mà sang bên ấy thì còn chỗ không
+
 Hay lại tiếp bước theo con đường của tổ tông
+
 Làm lúc chấp nhận mọi thứ đổ sông không phải cứ khổ công là lúa sẽ trổ bông
+
 Trang giấy trắng ta xóa rồi lại viết
+
 Theo đuổi mục tiêu ta vẫn chạy mải miết
+
 Nhưng có một điều ta cần phải biết là ta đã đi được bao xa trên dòng đời chảy xiết
 
+
 [Pre Chorus]
+
 Nhìn lại ngày tháng trôi theo mây trời
 
 [Chorus]
